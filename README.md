@@ -30,28 +30,64 @@ Sou motivado por desafios, aprendizado contínuo e pela oportunidade de desenvol
 
 ## <img src="https://img.shields.io/badge/-%20-E30F00?style=flat-square" height="15" align="absmiddle"/> Stack
 
-<p align="center">
-  <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-  <img alt="Laravel" src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/>
-  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img alt="React Native" src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <br/>
-  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white"/>
-  <img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</p>
+<table align="center">
+  <tr>
+    <td align="right"><b>Back-end</b></td>
+    <td><img src="https://skillicons.dev/icons?i=java,spring,php,laravel,py,nodejs,express&theme=dark" alt="Java, Spring Boot, PHP, Laravel, Python, Node.js, Express"/></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Front-end & Mobile</b></td>
+    <td><img src="https://skillicons.dev/icons?i=ts,js,react,tailwind,html,css,sass,bootstrap,vite&theme=dark" alt="TypeScript, JavaScript, React, React Native, Tailwind CSS, HTML, CSS, Sass, Bootstrap, Vite"/></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Banco de dados</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" alt="MySQL, PostgreSQL"/></td>
+  </tr>
+  <tr>
+    <td align="right"><b>DevOps & Ferramentas</b></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,githubactions,maven,git,github,vercel&theme=dark" alt="Docker, GitHub Actions, Maven, Git, GitHub, Vercel"/></td>
+  </tr>
+</table>
+
+---
+
+## <img src="https://img.shields.io/badge/-%20-E30F00?style=flat-square" height="15" align="absmiddle"/> Projetos em destaque
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Guilhr-07/ecommerce-api"><b>ecommerce-api</b></a><br/>
+      API REST de e-commerce com autenticação JWT, Spring Security e documentação OpenAPI.<br/>
+      <sub><code>Java</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>Docker</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Guilhr-07/controle-financeiro-api"><b>controle-financeiro-api</b></a><br/>
+      API de controle financeiro com consultas JPQL, migrações Flyway e testes JUnit 5.<br/>
+      <sub><code>Java</code> <code>Spring Data JPA</code> <code>Flyway</code> <code>GitHub Actions</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Guilhr-07/gestor-tarefas-api"><b>gestor-tarefas-api</b></a><br/>
+      API de gestão de tarefas com tratamento de erros padronizado (RFC 7807) e CI.<br/>
+      <sub><code>Java</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>Docker</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/GustavoHermogenes/SpringBoot_Learning"><b>SpringBoot_Learning</b></a><br/>
+      Aplicação full stack com Spring Boot, persistência em banco e páginas HTML/CSS.<br/>
+      <sub><code>Java</code> <code>Spring Boot</code> <code>Maven</code></sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## <img src="https://img.shields.io/badge/-%20-E30F00?style=flat-square" height="15" align="absmiddle"/> GitHub Stats
 
+<!-- github-readme-stats.vercel.app está fora do ar (503); estes dois serviços respondem -->
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=GustavoHermogenes&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=E30F00&icon_color=E30F00&text_color=C9C9C9&ring_color=E30F00" alt="GitHub Stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GustavoHermogenes&layout=compact&langs_count=7&hide_border=true&bg_color=0D0D0D&title_color=E30F00&text_color=C9C9C9" alt="Top Langs"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GustavoHermogenes&theme=github_dark" alt="GitHub Stats"/>
+  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=GustavoHermogenes&hide_border=true&background=0D0D0D&ring=E30F00&fire=E30F00&currStreakNum=F2F2F2&sideNums=F2F2F2&currStreakLabel=E30F00&sideLabels=C9C9C9&dates=8C8C8C&stroke=333333&locale=pt_BR" alt="Sequência de contribuições"/>
 </p>
 
 ---

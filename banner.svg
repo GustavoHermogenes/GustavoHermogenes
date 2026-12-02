@@ -44,8 +44,12 @@
 
   <text x="100" y="140" class="name">Gustavo Hermogenes</text>
   <text x="102" y="180" class="role">DESENVOLVEDOR FULL STACK</text>
-  <text x="102" y="214" class="stack">php · laravel · mysql · java · javascript<tspan class="cursor" fill="#E30F00">_</tspan></text>
+  <text x="102" y="214" class="stack">java · spring boot · php · laravel · react · typescript<tspan class="cursor" fill="#E30F00">_</tspan></text>
 
   <!-- linha inferior em degradê -->
   <rect x="0" y="296" width="1200" height="4" fill="url(#line)"/>
+
+  <!-- moldura dupla: preta por fora, vermelha por dentro -->
+  <rect x="3" y="3" width="1194" height="294" fill="none" stroke="#000000" stroke-width="6"/>
+  <rect x="8" y="8" width="1184" height="284" fill="none" stroke="#E30F00" stroke-width="3"/>
 </svg>
